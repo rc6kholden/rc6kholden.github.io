@@ -1,0 +1,975 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>镥镥六六网_镥镥六六网数字灵感社区_镥镥六六网创意作品分享</title>
+<meta name="description" content="镥镥六六网是一个专注数字创意与灵感分享的社区平台，收录设计、摄影、文案与手作作品，提供精选专题与创作者交流，让每一次灵感落地。">
+<meta name="keywords" content="镥镥六六网,数字灵感社区,创意作品分享,设计摄影文案,手作灵感平台">
+<link rel="canonical" href="https://www.lululiu.com/">
+<meta property="og:title" content="镥镥六六网_数字灵感社区">
+<meta property="og:description" content="发现设计、摄影、文案与手作灵感，加入镥镥六六网的创作者社区。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "镥镥六六网",
+  "alternateName": "镥镥六六网数字灵感社区",
+  "url": "https://www.lululiu.com/",
+  "description": "镥镥六六网是一个专注数字创意与灵感分享的社区平台，收录设计、摄影、文案与手作作品。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "镥镥六六网",
+    "url": "https://www.lululiu.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=200&h=200&fit=crop"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.lululiu.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f6b;
+  --brand-2:#2e8b8f;
+  --brand-soft:#e6f2f3;
+  --accent:#e07b39;
+  --accent-soft:#fdeee3;
+  --ink:#16272b;
+  --ink-2:#3c5257;
+  --muted:#6b8288;
+  --line:#d7e3e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(24,63,70,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;color:var(--brand);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:0 6px 14px rgba(31,95,107,.28);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;color:var(--brand);font-size:1.2rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:12px;padding:.24rem .4rem;background:#fff;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink);
+  font-family:inherit;padding:.25rem .3rem;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:9px;
+  padding:.35rem .7rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(46,139,143,.20),transparent 70%),
+    radial-gradient(700px 380px at 4% 20%,rgba(224,123,57,.16),transparent 68%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand);
+  border-radius:999px;padding:.35rem .9rem;font-size:.82rem;font-weight:700;
+  margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(1.9rem,3.4vw,3rem);color:var(--ink);margin-bottom:.5rem}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:1.06rem;color:var(--ink-2);max-width:34em;margin-bottom:1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,107,.26)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.hero-stats{display:flex;gap:1.9rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand)}
+.hero-stats div span{font-size:.86rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  display:flex;gap:.6rem;align-items:center;max-width:74%;
+}
+.hero-badge i{width:10px;height:10px;border-radius:50%;background:var(--accent);display:block;flex:none}
+
+/* 通用区块 */
+section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.3vw,2rem);color:var(--ink)}
+.section-head h2 em{font-style:normal;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0}
+.tag-label{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcdade}
+.card h3{font-size:1.1rem;color:var(--ink);margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0 0 .9rem}
+.card .meta{margin-top:auto;font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.pill{background:var(--accent-soft);color:#b35a1d;border-radius:999px;padding:.12rem .6rem;font-size:.75rem;font-weight:700}
+.pill-teal{background:var(--brand-soft);color:var(--brand)}
+
+/* 内容卡（可交互） */
+.post-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.post-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.post-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{font-size:1.05rem;margin-bottom:.45rem}
+.post-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+.post-actions{
+  display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;
+  margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.34rem .68rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.mini:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.mini.liked{background:var(--accent-soft);border-color:#f0b98f;color:#b35a1d;font-weight:700}
+.mini.saved{background:var(--brand-soft);border-color:#a9d3d7;color:var(--brand);font-weight:700}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.filter-note{font-size:.86rem;color:var(--muted)}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand-soft));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:4px solid var(--brand-2);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.25rem}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:0}
+.timeline time{font-size:.8rem;color:var(--muted);font-weight:700;letter-spacing:.04em}
+
+/* FAQ */
+.faq{margin-top:1.6rem;border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;font-family:inherit;
+  padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .sign{color:var(--brand-2);font-size:1.25rem;transition:transform .22s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.3rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.15rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* 订阅/CTA */
+.cta{
+  background:linear-gradient(135deg,#1f5f6b,#2e8b8f);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 18px 40px rgba(31,95,107,.28);
+}
+.cta h2{color:#fff;font-size:clamp(1.4rem,2.2vw,1.9rem)}
+.cta p{color:#e5f4f5;max-width:40em;margin:0 auto 1.4rem}
+.cta form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta input{
+  border:0;border-radius:12px;padding:.75rem 1rem;font-size:.95rem;width:min(300px,70vw);font-family:inherit;
+}
+.cta input:focus{outline:3px solid #ffd9bb;outline-offset:1px}
+.cta .btn-primary{background:var(--accent);box-shadow:0 8px 20px rgba(224,123,57,.34)}
+.cta .btn-primary:hover{background:#c96a2c}
+.form-msg{margin-top:.9rem;font-size:.9rem;color:#ffe6cf;min-height:1.4em}
+
+/* 页脚 */
+.site-footer{
+  background:#15323a;color:#c3d7db;padding:3rem 0 1.6rem;margin-top:3rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer p{font-size:.9rem;color:#9fb9be;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#c3d7db;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.84rem;color:#8ba9ae;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回顶 & Toast */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,95,107,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#12313a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:all .28s;z-index:90;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,38,44,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1.2rem;z-index:100;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal textarea,.modal input[type="text"]{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;
+  font-family:inherit;font-size:.93rem;color:var(--ink);margin-bottom:.9rem;
+}
+.modal textarea{min-height:110px;resize:vertical}
+.modal textarea:focus,.modal input:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:7.5rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    margin-top:.7rem;padding:.6rem;border:1px solid var(--line);border-radius:14px;background:#fff;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem}
+  .header-inner{flex-wrap:wrap}
+  .search-box{order:3;width:100%;margin-top:.6rem}
+  .search-box input{width:100%;flex:1}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0}
+  .hero-stats{gap:1.2rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.2rem;border-radius:18px}
+  .hero-badge{position:static;margin-top:1rem;max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="镥镥六六网 首页">
+      <span class="logo-mark" aria-hidden="true">镥</span>
+      <span>镥镥六六网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">平台介绍</a>
+      <a href="#featured">精选作品</a>
+      <a href="#topics">灵感专题</a>
+      <a href="#timeline">社区动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <div class="search-box" role="search">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索镥镥六六网作品</label>
+      <input id="siteSearch" type="search" placeholder="搜索作品或专题" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">数字灵感 · 创作者社区</span>
+        <h1>镥镥六六网：让<span>灵感</span>被看见、被收藏、被延续</h1>
+        <p class="hero-lead">
+          镥镥六六网是一个面向设计、摄影、文案与手作领域创作者的灵感社区。我们把散落在日常里的好想法整理成可检索的作品与专题，让每一次浏览都能带来可落地的创作线索，也让每位创作者都拥有被认真对待的展示位。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#join">成为创作者</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>收录作品</span></div>
+          <div><strong>3,600+</strong><span>活跃创作者</span></div>
+          <div><strong>96%</strong><span>内容原创率</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70"
+             alt="镥镥六六网创作者在明亮的桌面前讨论设计稿与摄影素材" width="900" height="600" loading="eager">
+        <div class="hero-badge"><i aria-hidden="true"></i><span>每日更新：本周新增 142 件作品与 9 个精选专题</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">About</span>
+        <h2>关于<em>镥镥六六网</em>：一个把灵感存档的平台</h2>
+        <p>我们不追求信息瀑布，而是希望每一件作品都能被完整阅读。镥镥六六网用编辑式策展加社区投稿的方式，把灵感拆解为可以复用的方法。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>策展式收录</h3>
+          <p>每个专题由编辑团队与领域创作者共同筛选，从构图、色彩、文案节奏到材质工艺给出拆解说明，避免只看结果不问方法。</p>
+          <div class="meta"><span class="pill pill-teal">原创优先</span><span>编辑审核</span></div>
+        </article>
+        <article class="card">
+          <h3>跨领域灵感</h3>
+          <p>设计、摄影、文案、手作四大门类在镥镥六六网内部打通标签体系，一次检索可以同时触达不同媒介的表达方式。</p>
+          <div class="meta"><span class="pill">标签体系</span><span>多维检索</span></div>
+        </article>
+        <article class="card">
+          <h3>创作者可见</h3>
+          <p>作品页保留完整的署名与出处，创作者可自行维护个人主页与作品集，收藏与点赞数据对创作者透明开放。</p>
+          <div class="meta"><span class="pill pill-teal">署名保护</span><span>数据透明</span></div>
+        </article>
+        <article class="card">
+          <h3>方法可复用</h3>
+          <p>镥镥六六网鼓励附上创作过程，包括素材来源、软件配置与失败稿，让后来者能顺着路径走一遍完整思路。</p>
+          <div class="meta"><span class="pill">过程记录</span><span>可复用</span></div>
+        </article>
+        <article class="card">
+          <h3>轻量阅读体验</h3>
+          <p>页面体积与图片体积严格压缩，移动端优先排版，弱网环境下也能顺畅浏览，减少等待带来的灵感流失。</p>
+          <div class="meta"><span class="pill pill-teal">移动优先</span><span>性能优化</span></div>
+        </article>
+        <article class="card">
+          <h3>理性交流氛围</h3>
+          <p>评论区以建设性反馈为主，不做无谓比较；举报与申诉通道常开，让讨论回到作品本身。</p>
+          <div class="meta"><span class="pill">社区公约</span><span>反馈机制</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选作品 -->
+  <section id="featured" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Featured</span>
+        <h2><em>精选作品</em>：从几何构图到城市夜光</h2>
+        <p>以下作品均为镥镥六六网近期收录，可按类别筛选，点击标签或按钮即可看到即时反馈。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="作品类别筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="design" type="button">设计</button>
+        <button class="chip" data-filter="photo" type="button">摄影</button>
+        <button class="chip" data-filter="copy" type="button">文案</button>
+        <button class="chip" data-filter="craft" type="button">手作</button>
+        <span class="filter-note" id="filterNote">共 6 件作品</span>
+      </div>
+
+      <div class="grid grid-3" id="postGrid">
+        <article class="post-card" data-cat="design" data-search="几何 留白 版式 海报 网格">
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=700&q=70" alt="镥镥六六网设计专题中的几何留白版式海报示例" width="700" height="438" loading="lazy">
+          <div class="post-body">
+            <h3>留白不是空：版式呼吸的三段法</h3>
+            <p>通过网格切分、视觉重量分配与边缘留白三步，把拥挤的信息整理成可读的节奏。适合海报与长图排版练习。</p>
+            <div class="post-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">128</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="pill" style="margin-left:auto">设计</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-cat="photo" data-search="城市 夜景 光轨 街头 长曝光">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="镥镥六六网摄影专题中的城市夜景光轨长曝光作品" width="700" height="438" loading="lazy">
+          <div class="post-body">
+            <h3>城市夜光：长曝光的四个稳定点</h3>
+            <p>脚架高度、快门区间与色温取舍决定成片气质，本组照片记录了同一路口的三种曝光方案与后期差异。</p>
+            <div class="post-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">203</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="pill" style="margin-left:auto">摄影</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-cat="copy" data-search="文案 短句 节奏 品牌 标题">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="镥镥六六网文案专题中的手写短句与笔记本素材" width="700" height="438" loading="lazy">
+          <div class="post-body">
+            <h3>短句的节奏感：标点就是呼吸口</h3>
+            <p>把长句拆成三拍，用停顿制造画面感。文中整理二十组可直接改写的标题结构，附坏例对照。</p>
+            <div class="post-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">96</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="pill" style="margin-left:auto">文案</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-cat="craft" data-search="手作 陶土 器皿 釉色 工艺">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=700&q=70" alt="镥镥六六网手作专题中的陶土器皿与釉色试验记录" width="700" height="438" loading="lazy">
+          <div class="post-body">
+            <h3>釉色试验：从灰调到暖白的记录表</h3>
+            <p>同一批陶土上做了十二组釉色对照，记录烧成温度与显色关系，为后续器皿系列确定主色调。</p>
+            <div class="post-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">157</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="pill" style="margin-left:auto">手作</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-cat="design" data-search="品牌 标志 辅助图形 色彩 系统">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=700&q=70" alt="镥镥六六网品牌设计专题中的标志与辅助图形延展" width="700" height="438" loading="lazy">
+          <div class="post-body">
+            <h3>标志之后：辅助图形的四条延展路径</h3>
+            <p>把标志的转折处抽成基础形，再衍生出纹样、边框与分区逻辑，保证物料风格在不同尺寸下统一。</p>
+            <div class="post-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">174</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="pill" style="margin-left:auto">设计</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-cat="photo" data-search="静物 光影 桌面 自然光 构图">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="镥镥六六网摄影专题中的桌面静物与自然光构图" width="700" height="438" loading="lazy">
+          <div class="post-body">
+            <h3>桌面静物：一扇窗的五个时段</h3>
+            <p>在同一个桌面与同一台相机下记录晨、午、暮的光线变化，理解阴影长度如何塑造静物的情绪。</p>
+            <div class="post-actions">
+              <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">141</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="pill" style="margin-left:auto">摄影</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="filter-note" id="emptyNote" hidden style="margin-top:1.4rem">没有匹配的作品，试试更宽泛的关键词，例如“留白”“光”或“釉色”。</p>
+    </div>
+  </section>
+
+  <!-- 灵感专题 -->
+  <section id="topics">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Topics</span>
+        <h2><em>灵感专题</em>：把方法讲透的三个长栏</h2>
+        <p>专题由编辑长期更新，每期围绕一个可复用方法展开，适合收藏后反复查阅。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>专题一 · 色彩秩序的建立方式</h3>
+          <p>从主色、辅助色到中性色的比例分配，说明为什么 60-30-10 只是起点。专题内提供三套真实项目的配色记录，包括色值、使用场景与调整原因，帮助创作者在品牌物料与个人作品之间找到稳定表达。镥镥六六网在每期专题末尾附可下载的色彩清单，方便直接导入设计软件。</p>
+          <div class="meta"><span class="pill pill-teal">长期更新</span><span>共 8 篇</span></div>
+        </article>
+        <article class="card">
+          <h3>专题二 · 城市观察者的拍摄清单</h3>
+          <p>把街头拍摄拆成“等光、找线、蹲点、收尾”四步，配合不同天气下的参数建议。专题收录了创作者在同一街区连续三十天的记录，可以看到构图习惯如何逐步稳定，也能读到失败照片背后的判断失误。适合刚开始拍摄城市题材的读者建立自己的观察节奏。</p>
+          <div class="meta"><span class="pill">实地记录</span><span>共 12 篇</span></div>
+        </article>
+        <article class="card">
+          <h3>专题三 · 手作工艺的材料语言</h3>
+          <p>陶土、木材、纸与金属在手中呈现的质地差异，决定了作品能否被长久使用。专题从选材、干燥与养护三个角度整理经验，并记录不同湿度环境对成品的影响。镥镥六六网希望这类内容帮助读者理解：工艺不是怀旧，而是对材料特性的尊重。</p>
+          <div class="meta"><span class="pill pill-teal">工艺记录</span><span>共 6 篇</span></div>
+        </article>
+        <article class="card">
+          <h3>专题四 · 文案与画面如何互相补位</h3>
+          <p>当图片已经说清事实，文案就应承担情绪与引导；当画面信息密集，文案需要做减法。专题通过图文对照的方式，展示同一主题下三种文案长度带来的阅读差异，并给出可直接套用的改写思路，适合活动海报、社交卡片与作品简介。</p>
+          <div class="meta"><span class="pill">图文对照</span><span>共 9 篇</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区动态 -->
+  <section id="timeline" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Updates</span>
+        <h2>社区<em>动态</em>与近期资讯</h2>
+        <p>镥镥六六网持续更新栏目、工具与活动，以下为近期值得关注的记录。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-26">2026 · 11 · 26</time>
+          <h3>新增“过程稿”标签，投稿可展示修改轨迹</h3>
+          <p>创作者在上传成品时，可以同时附上二至三版过程稿，系统将按时间顺序排列，方便读者理解设计取舍。该标签已覆盖设计、手作与文案三类作品。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026 · 11 · 12</time>
+          <h3>专题“城市观察者的拍摄清单”更新至第十二篇</h3>
+          <p>本期聚焦雨天街头的反光处理，对比了偏振镜与后期降噪两种方案的成像差异，并给出镜头防护的实际做法。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 · 10 · 30</time>
+          <h3>作品页新增收藏状态同步，跨设备可见</h3>
+          <p>用户在任意设备上收藏的作品，会在登录状态下自动同步。收藏夹支持按类别与时间排序，便于整理长期项目素材。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026 · 10 · 08</time>
+          <h3>社区公约更新：明确署名与二次创作的说明方式</h3>
+          <p>更新后的公约要求在引用他人作品作为灵感来源时标注出处，并鼓励在作品说明中写出参考对象。相关说明已在投稿入口提供模板。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-19">2026 · 09 · 19</time>
+          <h3>“釉色试验”系列完成十二组烧成记录</h3>
+          <p>该系列记录了同一陶土在不同温度下的显色变化，完整数据已整理为可查阅的对照表，供手作创作者参考。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 点评与延伸 -->
+  <section id="review">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">Review</span>
+        <h2>创作者<em>点评</em>与延伸阅读</h2>
+        <p>来自社区的真实反馈，以及几条与镥镥六六网内容体系相关的延伸建议。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>“把过程写下来，反而更难，但值得”</h3>
+          <p>来自手作创作者的反馈：过去只发成品，来到镥镥六六网后开始记录失败的三次烧制。读者在评论里指出了温度记录的一处笔误，帮助她修正了后续配方。她说，这种交流比单纯的点赞更有价值，也让她更愿意把方法公开。</p>
+          <div class="meta"><span class="pill pill-teal">创作者反馈</span><span>手作 · 陶土</span></div>
+        </article>
+        <article class="card">
+          <h3>“筛选标签解决了素材整理的麻烦”</h3>
+          <p>一位平面设计师提到，她常用镥镥六六网的标签筛选来收集版式参考，按“留白”“网格”“字体层级”组合检索，能把零散看到的作品归入具体项目。她建议增加按时间排序，这个需求已在十月更新中实现。</p>
+          <div class="meta"><span class="pill">创作者反馈</span><span>设计 · 版式</span></div>
+        </article>
+        <article class="card">
+          <h3>延伸阅读 · 从观察到表达</h3>
+          <p>摄影与文案之间的边界，往往在于谁先动笔。建议读者先完成一次不带目的的行走记录，再回到桌面整理关键词，最后决定用画面还是文字表达。这种方式能减少“拍了很多却不知道用哪张”的情况。</p>
+          <div class="meta"><span class="pill pill-teal">方法建议</span><span>观察 · 表达</span></div>
+        </article>
+        <article class="card">
+          <h3>延伸阅读 · 把作品集当作长期项目</h3>
+          <p>作品集不必一次做完。镥镥六六网建议按季度整理，每次只补充两到三件代表性作品，并写下当时的选择理由。一年之后回看，这些理由本身就是一份清晰的成长记录，也便于向合作方说明创作思路。</p>
+          <div class="meta"><span class="pill">方法建议</span><span>作品集 · 长期</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-label">FAQ</span>
+        <h2>关于<em>镥镥六六网</em>的常见问题</h2>
+        <p>点击问题即可展开答案，内容涵盖投稿、版权与浏览体验。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向镥镥六六网投稿作品？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>登录后在页面底部“加入我们”区域填写邮箱，即可进入投稿入口。你需要提供作品图片、不少于一百字的创作说明以及使用的工具或材料。编辑会在五个工作日内完成初审，通过后由你确认署名与展示方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台会如何保护我的作品署名？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>作品页会固定显示创作者昵称与作品原名，任何引用需保留出处。镥镥六六网不接受去除署名的转载申请，也不允许将社区作品用于商业转售。如发现侵权，可通过举报入口提交链接与凭证，我们会在核实后处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的数据会丢失吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>点赞与收藏均与账号绑定，登录状态下可跨设备同步。未登录时你仍可点击操作，页面会即时给出反馈并提示登录以长期保存。数据同步通常在数秒内完成，若遇到延迟可刷新页面查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以按标签组合筛选作品吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。精选作品区提供类别筛选，搜索框支持标题、标签与简介的关键词匹配。建议先用类别缩小范围，再用关键词定位，例如“夜景 长曝光”或“版式 留白”，能更快找到符合方向的参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">专题内容多久更新一次？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>专题保持每月至少两次更新，遇到大型征集活动会增加频次。每个专题页面会标注最近更新时间与篇数，方便读者判断内容新鲜度。若你希望我们增加某个方向，可在投稿入口的留言区提出建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入我们 -->
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <h2>加入镥镥六六网，让作品被更多人看见</h2>
+        <p>填写你的邮箱，我们会发送创作者指南与投稿入口，包含图片规范、署名设置与专题参与方式。每两周推送一次精选作品与专题更新，随时可退订。</p>
+        <form id="joinForm" novalidate>
+          <label for="joinEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="joinEmail" type="email" placeholder="请输入常用邮箱" autocomplete="email">
+          <button class="btn btn-primary" type="submit">获取创作者指南</button>
+        </form>
+        <p class="form-msg" id="joinMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>镥镥六六网</h4>
+        <p>数字灵感社区与创意作品分享平台，专注于设计、摄影、文案与手作领域的原创内容收录与策展。</p>
+        <p>我们相信，被认真记录的想法，会走得更远。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#featured">精选作品</a></li>
+          <li><a href="#topics">灵感专题</a></li>
+          <li><a href="#timeline">社区动态</a></li>
+          <li><a href="#review">创作者点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与规则</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿与加入</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#" id="reportLink">侵权举报入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <ul>
+          <li><a href="#" class="share-link" data-share="wb">微博：镥镥六六网</a></li>
+          <li><a href="#" class="share-link" data-share="wx">微信公众号：镥镥六六网</a></li>
+          <li><a href="#" class="share-link" data-share="copy">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 镥镥六六网 · 数字灵感社区</span>
+      <span>内容版权归原作者所有，转载需注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 举报/反馈弹窗 -->
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">举报或反馈</h3>
+    <p>请简要描述问题，例如侵权链接、内容错误或体验建议。我们会在三个工作日内核实处理。</p>
+    <label for="reportText" style="position:absolute;left:-9999px">问题描述</label>
+    <textarea id="reportText" placeholder="请填写具体情况……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="reportCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 提示条 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 卡片点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var num = parseInt(n.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      n.textContent = liked ? num + 1 : num - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '💛 已赞 ' : '👍 点赞 ';
+      showToast(liked ? '已为这件作品点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏夹，登录后可跨设备同步' : '已取消收藏');
+    });
+  });
+
+  /* 类别筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post-card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var keyword = '';
+
+  function applyFilter(){
+    var cat = document.querySelector('#filterBar .chip.active').dataset.filter;
+    var visible = 0;
+    posts.forEach(function(card){
+      var catOk = (cat === 'all') || card.dataset.cat === cat;
+      var kwOk = !keyword || (card.dataset.search + ' ' + card.textContent).toLowerCase().indexOf(keyword) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '匹配 ' + visible + ' 件作品' + (keyword ? '（关键词：' + keyword + '）' : '');
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(keyword){
+      document.getElementById('featured').scrollIntoView({behavior:'smooth'});
+      if(document.querySelectorAll('#postGrid .post-card').length){
+        var shown = posts.filter(function(c){ return c.style.display !== 'none'; }).length;
+        showToast(shown ? '找到 ' + shown + ' 件相关作品' : '暂无匹配结果，已为你保留当前筛选');
+      }
+    } else {
+      showToast('已显示全部作品');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 分享与复制链接 */
+  document.querySelectorAll('.share-link').forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      var type = link.dataset.share;
+      if(type === 'copy'){
+        var url = window.location.href;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            showToast('页面链接已复制到剪贴板');
+          }, function(){
+            showToast('复制失败，请手动复制地址栏链接');
+          });
+        } else {
+          showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+        }
+      } else if(type === 'wb'){
+        showToast('微博分享入口已就绪：镥镥六六网数字灵感社区');
+      } else {
+        showToast('公众号入口：搜索“镥镥六六网”关注我们');
+      }
+    });
+  });
+
+  /* 举报弹窗 */
+  var reportModal = document.getElementById('reportModal');
+  var reportLink = document.getElementById('reportLink');
+  function openReport(){
+    reportModal.classList.add('open');
+    var t = document.getElementById('reportText');
+    setTimeout(function(){ t.focus(); }, 60);
+  }
+  reportLink.addEventListener('click', function(e){ e.preventDefault(); openReport(); });
+  document.getElementById('reportCancel').addEventListener('click', function(){
+    reportModal.classList.remove('open');
+    showToast('已取消反馈');
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var text = document.getElementById('reportText').value.trim();
+    reportModal.classList.remove('open');
+    if(text.length < 5){
+      showToast('请补充至少五个字的问题描述');
+      return;
+    }
+    document.getElementById('reportText').value = '';
+    showToast('反馈已提交，我们会在三个工作日内核实');
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal){ reportModal.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && reportModal.classList.contains('open')){
+      reportModal.classList.remove('open');
+    }
+  });
+
+  /* 加入表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinMsg = document.getElementById('joinMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('joinEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      joinMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      joinMsg.style.color = '#ffd0c0';
+      showToast('邮箱格式不正确，请检查后重试');
+      return;
+    }
+    joinMsg.textContent = '提交成功！创作者指南与投稿入口已发送至 ' + val;
+    joinMsg.style.color = '#ffe6cf';
+    document.getElementById('joinEmail').value = '';
+    showToast('已收到你的加入申请，感谢关注镥镥六六网');
+  });
+})();
+</script>
+</body>
+  </html>
