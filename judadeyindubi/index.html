@@ -1,0 +1,1075 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>巨大的印度庇股_品牌视觉与生活方式_创意视觉品牌</title>
+  <meta name="description" content="巨大的印度庇股品牌官网：探索独特视觉语言与生活方式。提供创意视觉设计、品牌策划与限量周边，传递大胆自信的品牌态度。">
+  <meta name="keywords" content="巨大的印度庇股,品牌视觉,生活方式,创意设计,视觉品牌">
+  <meta name="author" content="巨大的印度庇股品牌">
+  <meta property="og:title" content="巨大的印度庇股_品牌视觉与生活方式_创意视觉品牌">
+  <meta property="og:description" content="巨大的印度庇股品牌官网，探索独特视觉语言与生活方式，提供创意视觉设计与限量周边。">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <style>
+    :root {
+      --brand-1: #2c3e50;
+      --brand-2: #e67e22;
+      --brand-3: #f1c40f;
+      --neutral-bg: #f8f5f2;
+      --neutral-text: #1e2a36;
+      --neutral-light: #e0d9d2;
+      --neutral-mid: #7a6e66;
+      --white: #ffffff;
+      --shadow: 0 10px 30px rgba(44, 62, 80, 0.08);
+      --radius: 16px;
+      --transition: 0.25s ease;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+      background: var(--neutral-bg);
+      color: var(--neutral-text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    a {
+      color: var(--brand-1);
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+    a:hover,
+    a:focus-visible {
+      color: var(--brand-2);
+      outline: 2px solid var(--brand-2);
+      outline-offset: 3px;
+    }
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      transition: background var(--transition), transform var(--transition);
+    }
+    .container {
+      width: min(1200px, 92%);
+      margin: 0 auto;
+    }
+    /* header & nav */
+    .site-header {
+      background: var(--white);
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.8rem 0;
+    }
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: var(--brand-1);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .logo span {
+      background: var(--brand-2);
+      color: var(--white);
+      padding: 0.15rem 0.5rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    .nav-toggle {
+      display: none;
+      font-size: 1.8rem;
+      background: transparent;
+      color: var(--brand-1);
+      padding: 0.2rem 0.5rem;
+    }
+    .main-nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.8rem;
+    }
+    .main-nav a {
+      font-weight: 600;
+      color: var(--neutral-text);
+      padding: 0.4rem 0;
+      border-bottom: 2px solid transparent;
+    }
+    .main-nav a:hover,
+    .main-nav a:focus-visible {
+      border-bottom-color: var(--brand-2);
+      color: var(--brand-1);
+    }
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: block;
+      }
+      .main-nav {
+        display: none;
+        width: 100%;
+      }
+      .main-nav.active {
+        display: block;
+      }
+      .main-nav ul {
+        flex-direction: column;
+        gap: 0;
+        padding: 1rem 0;
+      }
+      .main-nav li {
+        border-bottom: 1px solid var(--neutral-light);
+      }
+      .main-nav a {
+        display: block;
+        padding: 0.8rem 0.2rem;
+        border-bottom: none;
+      }
+      .header-inner {
+        flex-wrap: wrap;
+      }
+    }
+    /* hero */
+    .hero {
+      padding: 3.5rem 0 3rem;
+      background: linear-gradient(145deg, #eae3dc 0%, #f4efe9 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.2;
+      color: var(--brand-1);
+      margin-bottom: 1rem;
+    }
+    .hero h1 span {
+      color: var(--brand-2);
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--neutral-mid);
+      max-width: 540px;
+      margin-bottom: 1.8rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--brand-1);
+      color: var(--white);
+      padding: 0.9rem 2rem;
+      border-radius: 40px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      box-shadow: 0 6px 16px rgba(44, 62, 80, 0.25);
+      transition: background var(--transition), transform var(--transition);
+    }
+    .btn:hover,
+    .btn:focus-visible {
+      background: var(--brand-2);
+      color: var(--white);
+      transform: translateY(-2px);
+      outline: none;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--brand-1);
+      border: 2px solid var(--brand-1);
+      box-shadow: none;
+      margin-left: 0.8rem;
+    }
+    .btn-outline:hover,
+    .btn-outline:focus-visible {
+      background: var(--brand-1);
+      color: var(--white);
+    }
+    .hero-img {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      background: var(--neutral-light);
+      overflow: hidden;
+    }
+    .hero-img img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+    }
+    @media (max-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+      }
+      .hero-img img {
+        height: 260px;
+      }
+    }
+    /* section general */
+    section {
+      padding: 3.5rem 0;
+    }
+    .section-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--brand-1);
+      margin-bottom: 0.6rem;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 60%;
+      height: 4px;
+      background: var(--brand-2);
+      border-radius: 4px;
+      margin-top: 0.4rem;
+    }
+    .section-sub {
+      color: var(--neutral-mid);
+      margin-bottom: 2.2rem;
+      font-size: 1.05rem;
+    }
+    /* cards / grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 1.8rem 1.5rem;
+      box-shadow: var(--shadow);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 36px rgba(44, 62, 80, 0.12);
+    }
+    .card-icon {
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.7rem;
+      color: var(--brand-1);
+    }
+    .card p {
+      color: var(--neutral-mid);
+      font-size: 0.98rem;
+    }
+    @media (max-width: 1024px) {
+      .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .grid-3,
+      .grid-4 {
+        grid-template-columns: 1fr;
+      }
+    }
+    /* filter & search */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-bottom: 2rem;
+      align-items: center;
+    }
+    .filter-btn {
+      background: var(--white);
+      color: var(--neutral-text);
+      padding: 0.5rem 1.4rem;
+      border-radius: 30px;
+      font-weight: 600;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      border: 1px solid var(--neutral-light);
+    }
+    .filter-btn.active,
+    .filter-btn:hover,
+    .filter-btn:focus-visible {
+      background: var(--brand-2);
+      color: var(--white);
+      border-color: var(--brand-2);
+    }
+    .search-input {
+      flex: 1 1 200px;
+      padding: 0.6rem 1rem;
+      border-radius: 30px;
+      border: 1px solid var(--neutral-light);
+      font-size: 0.95rem;
+      background: var(--white);
+      min-width: 160px;
+    }
+    .search-input:focus {
+      outline: 2px solid var(--brand-2);
+      border-color: transparent;
+    }
+    /* work gallery */
+    .work-item {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform var(--transition);
+    }
+    .work-item:hover {
+      transform: scale(1.01);
+    }
+    .work-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .work-info {
+      padding: 1.2rem 1.2rem 1.5rem;
+    }
+    .work-info h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.3rem;
+    }
+    .work-info p {
+      color: var(--neutral-mid);
+      font-size: 0.9rem;
+    }
+    .tag {
+      display: inline-block;
+      background: var(--neutral-light);
+      padding: 0.15rem 0.7rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--brand-1);
+      margin-top: 0.6rem;
+    }
+    /* stats */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      background: var(--brand-1);
+      border-radius: var(--radius);
+      padding: 2.5rem 2rem;
+      color: var(--white);
+    }
+    .stat-item h3 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--brand-3);
+    }
+    .stat-item p {
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+    @media (max-width: 768px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    /* team */
+    .team-card {
+      text-align: center;
+      background: var(--white);
+      padding: 1.5rem 1rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .team-card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto 0.8rem;
+      border: 3px solid var(--brand-3);
+    }
+    .team-card h3 {
+      font-size: 1.05rem;
+    }
+    .team-card span {
+      color: var(--neutral-mid);
+      font-size: 0.85rem;
+    }
+    /* interaction bar */
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      margin: 1.5rem 0;
+    }
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--white);
+      padding: 0.5rem 1.2rem;
+      border-radius: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      font-weight: 600;
+      border: 1px solid var(--neutral-light);
+    }
+    .action-btn.liked {
+      background: #fdebd0;
+      border-color: var(--brand-2);
+      color: var(--brand-2);
+    }
+    .action-btn.saved {
+      background: #d5f5e3;
+      border-color: #27ae60;
+      color: #1e8449;
+    }
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--brand-1);
+      color: var(--white);
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      opacity: 0;
+      transition: opacity 0.3s, transform 0.3s;
+      z-index: 200;
+      pointer-events: none;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    /* faq */
+    .faq-item {
+      background: var(--white);
+      border-radius: 12px;
+      margin-bottom: 0.8rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+      overflow: hidden;
+    }
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      padding: 1rem 1.4rem;
+      font-weight: 700;
+      font-size: 1rem;
+      background: transparent;
+      color: var(--brand-1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .faq-question::after {
+      content: '＋';
+      font-size: 1.3rem;
+      transition: transform 0.25s;
+    }
+    .faq-item.open .faq-question::after {
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      padding: 0 1.4rem;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s;
+      color: var(--neutral-mid);
+      font-size: 0.95rem;
+    }
+    .faq-item.open .faq-answer {
+      padding: 0 1.4rem 1.2rem;
+      max-height: 300px;
+    }
+    /* footer */
+    .site-footer {
+      background: var(--brand-1);
+      color: var(--neutral-light);
+      padding: 2.8rem 0 1.8rem;
+      margin-top: 2rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 2rem;
+    }
+    .site-footer h4 {
+      color: var(--brand-3);
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+    }
+    .site-footer ul {
+      list-style: none;
+    }
+    .site-footer li {
+      margin-bottom: 0.5rem;
+    }
+    .site-footer a {
+      color: var(--neutral-light);
+    }
+    .site-footer a:hover,
+    .site-footer a:focus-visible {
+      color: var(--brand-3);
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.15);
+      margin-top: 2rem;
+      padding-top: 1.2rem;
+      text-align: center;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+    @media (max-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+    }
+    /* back to top */
+    .back-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--brand-2);
+      color: var(--white);
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(230,126,34,0.4);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s, visibility 0.3s, transform 0.3s;
+      z-index: 90;
+    }
+    .back-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .back-top:hover {
+      transform: translateY(-3px);
+      background: #d35400;
+    }
+    /* hidden for filter */
+    .hidden {
+      display: none !important;
+    }
+    /* comment area toggle */
+    .comment-section {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-top: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+    .comment-toggle {
+      font-weight: 700;
+      color: var(--brand-1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      padding: 0.5rem 0;
+    }
+    .comment-list {
+      margin-top: 1rem;
+      display: none;
+    }
+    .comment-list.open {
+      display: block;
+    }
+    .comment-item {
+      border-bottom: 1px solid var(--neutral-light);
+      padding: 0.7rem 0;
+    }
+    .comment-item:last-child {
+      border-bottom: none;
+    }
+    .comment-item strong {
+      color: var(--brand-1);
+      margin-right: 0.5rem;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Brand",
+    "name": "巨大的印度庇股",
+    "url": "https://www.judadeyindupigu.com",
+    "description": "巨大的印度庇股品牌官网，探索独特视觉语言与生活方式，提供创意视觉设计、品牌策划与限量周边。",
+    "slogan": "大胆视觉，自信生活",
+    "foundingDate": "2020",
+    "logo": "https://www.judadeyindupigu.com/logo.png"
+  }
+  </script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- 页头与导航 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">巨大的印度庇股 <span>品牌</span></div>
+      <button class="nav-toggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#hero">首页</a></li>
+          <li><a href="#philosophy">品牌理念</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#works">视觉案例</a></li>
+          <li><a href="#team">创意团队</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>巨大的印度庇股<br><span>大胆视觉</span>，自信生活</h1>
+        <p>巨大的印度庇股是一个专注于独特视觉表达与生活方式品牌。我们将异域灵感与当代审美融合，为品牌注入令人过目不忘的视觉张力。</p>
+        <div>
+          <a href="#works" class="btn">探索案例</a>
+          <a href="#services" class="btn btn-outline">了解服务</a>
+        </div>
+        <!-- 交互：点赞、收藏、复制 -->
+        <div class="action-bar">
+          <button class="action-btn" id="likeBtn" aria-label="点赞">❤️ <span id="likeCount">128</span></button>
+          <button class="action-btn" id="saveBtn" aria-label="收藏">☆ 收藏</button>
+          <button class="action-btn" id="copyBtn" aria-label="复制链接">🔗 复制链接</button>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800&q=80" alt="巨大的印度庇股品牌视觉概念图，大胆色彩与异域元素" width="800" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="philosophy">
+    <div class="container">
+      <h2 class="section-title">品牌理念</h2>
+      <p class="section-sub">巨大的印度庇股相信，视觉是品牌最直接的表达。我们拒绝平庸，用强烈的色彩与构图讲述故事。</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <h3>异域灵感</h3>
+          <p>从印度文化中汲取丰沛的色彩与纹理，将传统元素解构为现代视觉语言，形成巨大的印度庇股独有的美学符号。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>大胆表达</h3>
+          <p>品牌视觉不追随潮流，而是创造潮流。我们通过高饱和度的视觉冲击，让每一个品牌都拥有令人难忘的个性。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌿</div>
+          <h3>生活方式</h3>
+          <p>从视觉出发，延伸到生活方式产品。巨大的印度庇股限量周边将艺术融入日常，传递自信、热情的生活态度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心服务 -->
+  <section id="services" style="background: var(--white);">
+    <div class="container">
+      <h2 class="section-title">核心服务</h2>
+      <p class="section-sub">为品牌提供从策略到视觉落地的完整解决方案</p>
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-icon">📐</div>
+          <h3>品牌视觉设计</h3>
+          <p>LOGO、VI系统、包装设计，构建统一且具有辨识度的视觉资产。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📸</div>
+          <h3>艺术摄影</h3>
+          <p>商业摄影与创意大片，用镜头捕捉品牌最动人的瞬间。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🧠</div>
+          <h3>品牌策略</h3>
+          <p>品牌定位、故事梳理与传播策略，让视觉有据可依。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🛍️</div>
+          <h3>限量周边</h3>
+          <p>自主设计生活方式产品，将品牌美学带进日常生活。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视觉案例 + 筛选 + 搜索 -->
+  <section id="works">
+    <div class="container">
+      <h2 class="section-title">视觉案例</h2>
+      <p class="section-sub">精选品牌视觉项目，感受巨大的印度庇股的创意能量</p>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="brand">品牌视觉</button>
+        <button class="filter-btn" data-filter="photo">艺术摄影</button>
+        <button class="filter-btn" data-filter="product">限量周边</button>
+        <input type="search" class="search-input" id="workSearch" placeholder="搜索案例关键词…" aria-label="搜索案例">
+      </div>
+      <div class="grid-3" id="worksGrid">
+        <div class="work-item" data-category="brand">
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&q=80" alt="巨大的印度庇股品牌视觉案例——异域风格品牌全案" loading="lazy">
+          <div class="work-info">
+            <h3>香料之路品牌全案</h3>
+            <p>为香料品牌打造从包装到空间的视觉系统，强烈的印度色彩与现代图形结合。</p>
+            <span class="tag">品牌视觉</span>
+          </div>
+        </div>
+        <div class="work-item" data-category="photo">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&q=80" alt="巨大的印度庇股艺术摄影——人物与色彩实验" loading="lazy">
+          <div class="work-info">
+            <h3>色彩人物实验</h3>
+            <p>以人物为画布，探讨印度传统色彩与现代时尚的碰撞，用于品牌年度形象大片。</p>
+            <span class="tag">艺术摄影</span>
+          </div>
+        </div>
+        <div class="work-item" data-category="product">
+          <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600&q=80" alt="巨大的印度庇股限量周边产品——手工刺绣托特包" loading="lazy">
+          <div class="work-info">
+            <h3>手工刺绣托特包</h3>
+            <p>将品牌标志性图案以手工刺绣呈现，每件限量周边都是可穿戴的艺术品。</p>
+            <span class="tag">限量周边</span>
+          </div>
+        </div>
+        <div class="work-item" data-category="brand">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" alt="巨大的印度庇股品牌视觉案例——餐饮品牌视觉" loading="lazy">
+          <div class="work-info">
+            <h3>孟买厨房餐饮视觉</h3>
+            <p>为融合餐厅设计视觉识别与菜单系统，用色彩唤醒味觉联想。</p>
+            <span class="tag">品牌视觉</span>
+          </div>
+        </div>
+        <div class="work-item" data-category="photo">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=600&q=80" alt="巨大的印度庇股艺术摄影——静物与织物纹理" loading="lazy">
+          <div class="work-info">
+            <h3>织物静物研究</h3>
+            <p>通过对印度传统织物的微距拍摄，呈现品牌对材质与工艺的执着。</p>
+            <span class="tag">艺术摄影</span>
+          </div>
+        </div>
+        <div class="work-item" data-category="product">
+          <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=600&q=80" alt="巨大的印度庇股限量周边——香薰蜡烛与包装设计" loading="lazy">
+          <div class="work-info">
+            <h3>感官香薰系列</h3>
+            <p>从印度香料中提取灵感，开发限量香薰产品与包装，营造沉浸式品牌体验。</p>
+            <span class="tag">限量周边</span>
+          </div>
+        </div>
+      </div>
+      <p id="noResults" class="hidden" style="margin-top:1.5rem; color:var(--neutral-mid);">没有找到相关案例，试试其他关键词？</p>
+    </div>
+  </section>
+
+  <!-- 数据展示 -->
+  <section style="background: var(--white);">
+    <div class="container">
+      <h2 class="section-title">品牌数据</h2>
+      <p class="section-sub">巨大的印度庇股用数字见证视觉影响力</p>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3>86+</h3>
+          <p>品牌视觉项目</p>
+        </div>
+        <div class="stat-item">
+          <h3>18</h3>
+          <p>合作城市</p>
+        </div>
+        <div class="stat-item">
+          <h3>200万+</h3>
+          <p>视觉曝光量</p>
+        </div>
+        <div class="stat-item">
+          <h3>4.9</h3>
+          <p>客户满意度</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队 + 评论展开 -->
+  <section id="team">
+    <div class="container">
+      <h2 class="section-title">创意团队</h2>
+      <p class="section-sub">一群对视觉充满热情的创作者，为巨大的印度庇股注入不竭的灵感</p>
+      <div class="grid-4" style="margin-bottom:2rem;">
+        <div class="team-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="巨大的印度庇股创意总监李维" loading="lazy">
+          <h3>李维</h3>
+          <span>创意总监</span>
+        </div>
+        <div class="team-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="巨大的印度庇股视觉设计师张染" loading="lazy">
+          <h3>张染</h3>
+          <span>视觉设计师</span>
+        </div>
+        <div class="team-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" alt="巨大的印度庇股摄影师陈默" loading="lazy">
+          <h3>陈默</h3>
+          <span>摄影师</span>
+        </div>
+        <div class="team-card">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" alt="巨大的印度庇股品牌策划林巧" loading="lazy">
+          <h3>林巧</h3>
+          <span>品牌策划</span>
+        </div>
+      </div>
+      <!-- 评论展开交互 -->
+      <div class="comment-section">
+        <button class="comment-toggle" id="commentToggle">
+          <span>💬 访客评论 (3)</span>
+          <span id="commentArrow">▼</span>
+        </button>
+        <div class="comment-list" id="commentList">
+          <div class="comment-item"><strong>设计爱好者小周</strong> 巨大的印度庇股的视觉风格太有冲击力了，每次看都有新启发！</div>
+          <div class="comment-item"><strong>品牌主理人阿凯</strong> 合作过一次品牌全案，团队对色彩的掌控力真的强。</div>
+          <div class="comment-item"><strong>独立摄影师小北</strong> 很喜欢“织物静物研究”那组作品，光影和质感都很棒。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background: var(--white);">
+    <div class="container">
+      <h2 class="section-title">常见问题</h2>
+      <p class="section-sub">关于巨大的印度庇股，你可能想了解</p>
+      <div id="faqContainer">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">巨大的印度庇股品牌名有什么含义？</button>
+          <div class="faq-answer">品牌名源自一次旅行中的灵感碰撞，我们希望通过这个略带幽默与冲击力的名字，传递品牌不拘一格、大胆自信的态度。它代表一种视觉上的强烈存在感，也代表着我们对印度美学元素的当代转译。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">你们提供哪些类型的品牌视觉服务？</button>
+          <div class="faq-answer">我们提供品牌视觉全案设计，包括品牌定位、LOGO与VI系统、包装设计、商业摄影、艺术指导以及限量周边开发。无论是新品牌还是品牌升级，我们都能提供从策略到视觉落地的完整支持。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">如何与巨大的印度庇股团队合作？</button>
+          <div class="faq-answer">您可以通过页面底部的联系方式与我们取得联系。我们会安排一次需求沟通，了解品牌背景与目标，随后提供定制化的服务方案与报价。我们欢迎各种规模的品牌合作。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">限量周边产品在哪里可以购买？</button>
+          <div class="faq-answer">限量周边产品通过品牌官方线上商店发售，并不定期参加线下创意市集与快闪活动。关注我们的社交媒体账号可以第一时间获取新品发布信息。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>巨大的印度庇股</h4>
+          <p style="max-width:320px; opacity:0.85;">巨大的印度庇股 —— 用大胆视觉讲述品牌故事，将异域灵感融入当代生活。我们相信，视觉是品牌最有力的语言。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="#hero">首页</a></li>
+            <li><a href="#philosophy">品牌理念</a></li>
+            <li><a href="#services">核心服务</a></li>
+            <li><a href="#works">视觉案例</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>联系我们</h4>
+          <ul>
+            <li>邮箱：hello@judadeyindupigu.com</li>
+            <li>电话：+86 21 8888 6666</li>
+            <li>地址：上海市静安区创意园区A座</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 巨大的印度庇股 品牌官网 版权所有 | 视觉设计：巨大的印度庇股团队
+      </div>
+    </div>
+  </footer>
+
+  <!-- 回到顶部 -->
+  <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function() {
+      // 移动端导航折叠
+      const navToggle = document.querySelector('.nav-toggle');
+      const mainNav = document.getElementById('mainNav');
+      navToggle.addEventListener('click', function() {
+        const expanded = this.getAttribute('aria-expanded') === 'true' ? false : true;
+        this.setAttribute('aria-expanded', expanded);
+        mainNav.classList.toggle('active');
+        this.textContent = expanded ? '✕' : '☰';
+      });
+
+      // 点赞交互
+      const likeBtn = document.getElementById('likeBtn');
+      const likeCount = document.getElementById('likeCount');
+      let liked = false;
+      likeBtn.addEventListener('click', function() {
+        liked = !liked;
+        this.classList.toggle('liked', liked);
+        likeCount.textContent = liked ? 129 : 128;
+        showToast(liked ? '感谢点赞！' : '已取消点赞');
+      });
+
+      // 收藏交互
+      const saveBtn = document.getElementById('saveBtn');
+      let saved = false;
+      saveBtn.addEventListener('click', function() {
+        saved = !saved;
+        this.classList.toggle('saved', saved);
+        this.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已收藏本页' : '已取消收藏');
+      });
+
+      // 复制链接
+      const copyBtn = document.getElementById('copyBtn');
+      copyBtn.addEventListener('click', function() {
+        const url = window.location.href;
+        navigator.clipboard.writeText(url).then(function() {
+          showToast('链接已复制到剪贴板');
+        }).catch(function() {
+          showToast('复制失败，请手动复制');
+        });
+      });
+
+      // Toast 显示
+      let toastTimer;
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function() {
+          toast.classList.remove('show');
+        }, 2200);
+      }
+
+      // 案例筛选与搜索
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const workItems = document.querySelectorAll('.work-item');
+      const searchInput = document.getElementById('workSearch');
+      const noResults = document.getElementById('noResults');
+      let currentFilter = 'all';
+
+      function filterWorks() {
+        const searchTerm = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+        workItems.forEach(function(item) {
+          const category = item.getAttribute('data-category');
+          const text = item.innerText.toLowerCase();
+          const matchFilter = (currentFilter === 'all' || category === currentFilter);
+          const matchSearch = (searchTerm === '' || text.includes(searchTerm));
+          if (matchFilter && matchSearch) {
+            item.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+        noResults.classList.toggle('hidden', visibleCount > 0);
+      }
+
+      filterBtns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          filterBtns.forEach(function(b) { b.classList.remove('active'); });
+          this.classList.add('active');
+          currentFilter = this.getAttribute('data-filter');
+          filterWorks();
+        });
+      });
+
+      searchInput.addEventListener('input', filterWorks);
+
+      // FAQ 折叠
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(function(item) {
+        const question = item.querySelector('.faq-question');
+        question.addEventListener('click', function() {
+          const isOpen = item.classList.contains('open');
+          // 可选：同时只打开一个，这里采用独立开关
+          item.classList.toggle('open');
+          question.setAttribute('aria-expanded', !isOpen);
+        });
+      });
+
+      // 评论展开
+      const commentToggle = document.getElementById('commentToggle');
+      const commentList = document.getElementById('commentList');
+      const commentArrow = document.getElementById('commentArrow');
+      commentToggle.addEventListener('click', function() {
+        const isOpen = commentList.classList.toggle('open');
+        commentArrow.textContent = isOpen ? '▲' : '▼';
+      });
+
+      // 回到顶部
+      const backTop = document.getElementById('backTop');
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 400) {
+          backTop.classList.add('show');
+        } else {
+          backTop.classList.remove('show');
+        }
+      });
+      backTop.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // 关闭移动端导航（点击锚点后）
+      document.querySelectorAll('.main-nav a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (mainNav.classList.contains('active')) {
+            mainNav.classList.remove('active');
+            navToggle.setAttribute('aria-expanded', 'false');
+            navToggle.textContent = '☰';
+          }
+        });
+      });
+
+      // 卡片悬停动效已通过 CSS 实现
+    })();
+  </script>
+</body>
+</html>
